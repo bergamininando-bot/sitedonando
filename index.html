@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Carros</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            background-color: #f0f0f0;
+        }
+
+        /* Menu lateral */
+        .menu.lateral {
+            width: 200px;
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            height: 100vh;
+            position: fixed;
+        }
+
+        .menu.lateral h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu.lateral ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu.lateral ul li {
+            margin: 15px 0;
+        }
+
+        .menu.lateral ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            display: block;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        .menu.lateral ul li a:hover {
+            background-color: #444;
+        }
+
+        /* Conteúdo */
+        .conteudo {
+            margin-left: 220px;
+            padding: 20px;
+            flex: 1;
+        }
+
+        .conteudo header h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Seções de carros */
+        .carro {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .carro img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .carro h2 {
+            margin-top: 15px;
+            color: #333;
+        }
+
+        .carro p {
+            color: #555;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 10px;
+            background-color: #222;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <aside class="menu lateral">
+        <h2>Menu</h2>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Modelos</a></li>
+            <li><a href="#">Marcas</a></li>
+            <li><a href="#">Esportivo</a></li>
+            <li><a href="#">SUVs</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </aside>
+
+    <main class="conteudo">
+        <header>
+            <h1>Carros de Passeio</h1>
+        </header>
+
+        <section class="carro">
+            <img src="https://i.pinimg.com/1200x/7e/8c/9e/7e8c9e6467d54379dbfeb8a4fc90aaf4.jpg" alt="Impala 67 preto">
+            <h2>Impala 67</h2>
+            <p>Um carro histórico, famoso pela série Supernatural, e um carrão de respeito.</p>
+        </section>
+
+        <section class="carro">
+            <img src="https://preview.redd.it/5atw7ipu31i31.jpg?width=640&crop=smart&auto=webp&s=1d075e154300b62c6fbb883e2b4c1c72ecbf46a2" alt="Nissan GTR34 Skyline">
+            <h2>GTR34 Skyline</h2>
+            <p>Esse carro apareceu em Velozes e Furiosos e é conhecido como "Godzilla".</p>
+        </section>
+
+        <section class="carro">
+            <img src="https://s2-autoesporte.glbimg.com/eir3v-EbnSM35NWspD24jRuGN7E=/0x0:1600x1193/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_cf9d035bf26b4646b105bd958f32089d/internal_photos/bs/2021/z/S/5EBABuSSy4zLNdlzuHTg/reagge.png" alt="Virtus branco">
+            <h2>Virtus</h2>
+            <p>Lançamento de 2018, um carro espaçoso e confortável.</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 - Site de Carros</p>
+        </footer>
+    </main>
+</body>
+</html>
